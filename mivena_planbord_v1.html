@@ -913,6 +913,109 @@ body {
 }
 .toast.zichtbaar { transform: translateX(-50%) translateY(0); opacity: 1; }
 .toast svg { width: 14px; height: 14px; }
+/* ═══ TAB-BALK ═══ */
+.tab-balk{display:flex;gap:4px;padding:0 20px;background:var(--groen-dark);flex:none}
+.tab-knop{appearance:none;border:none;background:none;color:#A9C6B5;font-family:inherit;font-size:13px;font-weight:600;padding:11px 18px 10px;cursor:pointer;border-bottom:3px solid transparent;transition:all .12s;display:flex;align-items:center;gap:7px}
+.tab-knop:hover{color:#E4F1E9}
+.tab-knop.actief{color:#fff;border-bottom-color:var(--groen-licht)}
+.tab-knop svg{width:15px;height:15px}
+/* ═══ PRODUCTIE ═══ */
+.prod-top{display:flex;align-items:center;gap:16px;padding:12px 20px;background:var(--wit);border-bottom:1px solid var(--lijn);flex:none;flex-wrap:wrap}
+.prod-init{display:flex;align-items:center;gap:8px}
+.prod-init label{font-size:12px;font-weight:600;color:var(--muted)}
+.prod-init input{width:70px;border:1px solid var(--lijn);border-radius:8px;padding:7px 10px;font-family:inherit;font-size:13px;font-weight:700;text-transform:uppercase;text-align:center}
+.prod-init input:focus{outline:none;border-color:var(--groen-licht)}
+.prod-periode{display:flex;gap:6px}
+.prod-pchip{appearance:none;border:1px solid var(--lijn);background:var(--wit);color:var(--muted);font-family:inherit;font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:20px;cursor:pointer;transition:all .12s}
+.prod-pchip:hover{border-color:var(--groen-licht)}
+.prod-pchip.actief{background:var(--groen);border-color:var(--groen);color:#fff}
+.prod-toggle{display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--muted);cursor:pointer}
+.prod-telling{margin-left:auto;font-size:12px;color:var(--muted)}
+.prod-wrap{flex:1;overflow-y:auto;padding:16px 20px 44px;min-height:0}
+.prod-datelabel{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--groen-mid);margin:20px 2px 10px}
+.prod-datelabel:first-child{margin-top:2px}
+.prod-card{border:1px solid var(--lijn);border-radius:12px;overflow:hidden;box-shadow:0 2px 6px rgba(20,40,30,.05);margin-bottom:14px;background:#fff}
+.prod-tile{display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--groen);color:#fff}
+.prod-titel{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.prod-tnr{font-family:'Manrope',sans-serif;font-weight:800;font-size:20px;letter-spacing:.5px}
+.prod-tkl{font-family:'Manrope',sans-serif;font-weight:600;font-size:20px;opacity:.92}
+.prod-ttag{background:rgba(255,255,255,.15);border-radius:8px;padding:5px 11px;font-size:11px;font-weight:600;margin-left:4px}
+.prod-tsum{margin-left:auto;display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+.prod-badge{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:20px;background:rgba(255,255,255,.16);color:#fff;white-space:nowrap}
+.ptable{width:100%;border-collapse:collapse}
+.ptable th{font-size:9.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);text-align:left;padding:8px 12px 7px;font-weight:700;background:#F7FAF5;border-bottom:1px solid var(--lijn)}
+.ptable td{padding:11px 12px;font-size:12px;border-top:1px solid #EEF2EC;vertical-align:middle}
+.ptable tr:first-child td{border-top:none}
+.ptable .scol{text-align:center;width:54px}
+.p-art b{font-size:12.5px}.p-art span{color:var(--muted)}
+.psc{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:7px;border:1.5px solid var(--lijn);font-size:12px;font-weight:800;color:#C2C9BF;background:#fff;cursor:pointer;transition:all .1s}
+.psc:hover{border-color:var(--groen-licht)}
+.psc.on{background:var(--groen-zacht);border-color:var(--groen-licht);color:var(--groen-dark)}
+.psc.von{background:var(--blauw-zacht);border-color:#9EC0EC;color:#1B427A}
+.psc.lock{opacity:.5;background:#F1F1EE;border-style:dashed;cursor:not-allowed;color:#B6BBB2}
+.psc.deels{background:var(--amber-zacht);border-color:var(--amber);color:#9A5B10}
+.prod-rstat{font-size:11px;font-weight:600}
+.prod-rstat.todo{color:var(--muted)}.prod-rstat.bezig{color:var(--amber)}.prod-rstat.hold{color:#8A5410}.prod-rstat.ger{color:var(--groen-mid)}
+.prod-lock{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:800;color:#8A5410;background:#FBE2BE;border-radius:20px;padding:3px 9px}
+.prod-dash{color:#C7CCC2}
+.prod-menu{appearance:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid var(--lijn);border-radius:8px;color:var(--muted);font-weight:800;background:#fff;cursor:pointer}
+.prod-menu:hover{border-color:var(--groen-licht);background:#F4F8F2}
+.prow.hold td{background:#FCF6EA}
+.prow.ger td{background:#E8F6EC}
+.prod-opmtxt{font-size:11px;color:#7A4E0A;background:var(--amber-zacht);border-radius:7px;padding:3px 8px;cursor:pointer;display:inline-block;max-width:160px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
+.prod-filtergroep{display:flex;align-items:center;gap:7px}
+.prod-flbl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.prod-opmbadge{background:var(--rood);color:#fff;border-radius:20px;font-size:11px;font-weight:800;padding:3px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+.prod-opmbadge svg{width:12px;height:12px}
+.pn-lijst{margin-bottom:16px;display:flex;flex-direction:column;gap:8px;max-height:170px;overflow-y:auto}
+.pn-opm{background:var(--amber-zacht);border-radius:9px;padding:9px 12px;font-size:12.5px;color:#5c3d08;line-height:1.45}
+.pn-opm .meta{display:block;margin-top:4px;font-size:10.5px;color:#9A7B3A;font-weight:600}
+.pn-lijst .leeg{font-size:12px;color:var(--muted);opacity:.7}
+.prod-opm{margin-top:5px;font-size:11px;color:#7A4E0A;background:var(--amber-zacht);border-radius:7px;padding:4px 9px;display:inline-block}
+.prod-leeg{text-align:center;padding:60px 20px;color:var(--muted)}
+/* modals */
+.pm-bg{position:fixed;inset:0;background:rgba(15,25,20,.5);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:400;padding:20px}
+.pm-bg.open{display:flex}
+.pm{background:#fff;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.35);width:100%;max-width:420px;overflow:hidden}
+.pm.wide{max-width:560px}
+.pm-h{padding:20px 24px 14px;border-bottom:1px solid var(--lijn)}
+.pm-h h4{font-family:'Manrope',sans-serif;font-size:17px;font-weight:800;color:var(--groen-dark)}
+.pm-h p{font-size:12.5px;color:var(--muted);margin-top:5px}
+.pm-body{padding:18px 24px}
+.pm-foot{display:flex;align-items:center;gap:10px;padding:14px 24px 20px}
+.pm-b{appearance:none;border:none;font-family:inherit;font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:10px;cursor:pointer}
+.pm-annuleer{background:var(--lijn);color:var(--tekst)}
+.pm-ok{background:var(--groen-mid);color:#fff}
+.pm-extra{background:none;color:var(--rood);border:1px solid #FECACA}
+.pm-area{width:100%;border:1px solid var(--lijn);border-radius:9px;padding:10px 12px;font-family:inherit;font-size:13px;resize:vertical}
+.pm-area:focus{outline:none;border-color:var(--groen-licht)}
+.pb-collbl{display:flex;gap:10px;font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700;margin-bottom:8px;padding:0 2px}
+.pb-collbl .c1{flex:1}.pb-collbl .c2{width:110px}.pb-collbl .c3{width:34px}
+.pb-row{display:flex;gap:10px;align-items:center;margin-bottom:9px}
+.pb-binput{flex:1;border:1px solid var(--lijn);border-radius:9px;padding:10px 12px;font-family:inherit;font-size:13px;font-weight:600}
+.pb-qinput{width:110px;border:1px solid var(--lijn);border-radius:9px;padding:10px 12px;font-family:inherit;font-size:13px}
+.pb-binput:focus,.pb-qinput:focus{outline:none;border-color:var(--groen-licht)}
+.pb-rm{width:34px;height:38px;border:1px solid var(--lijn);border-radius:9px;background:#fff;color:var(--muted);font-size:16px;cursor:pointer;flex:none}
+.pb-rm:hover{border-color:#FECACA;color:var(--rood);background:#FEF2F2}
+.pb-bigbtn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--groen-mid);color:#fff;border:none;border-radius:12px;padding:14px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.pb-bigbtn svg{width:19px;height:19px}
+.pb-of{display:flex;align-items:center;gap:12px;margin:16px 0;color:var(--muted);font-size:12px;font-weight:600}
+.pb-of::before,.pb-of::after{content:"";flex:1;height:1px;background:var(--lijn)}
+.pb-deelslbl{font-size:12.5px;font-weight:600;color:var(--tekst);margin-bottom:9px;display:flex;align-items:center;gap:7px}
+.pb-dot{width:13px;height:13px;border-radius:50%;background:var(--amber)}
+.pb-deelsrij{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.pb-numin{width:80px;border:1.5px solid var(--amber);border-radius:10px;padding:11px;font-family:inherit;font-size:16px;font-weight:700;text-align:center;color:#9A5B10;background:var(--amber-zacht)}
+.pb-numin:focus{outline:none}
+.pb-vantxt{font-size:13px;color:var(--muted)}
+.pb-deelsbtn{margin-left:auto;background:var(--amber);color:#fff;border:none;border-radius:10px;padding:11px 18px;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.pb-batchlbl{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700;border-top:1px dashed var(--lijn);padding-top:14px;margin-bottom:8px}
+.pb-reset{display:block;margin-top:14px;font-size:12px;color:var(--rood);text-decoration:underline;cursor:pointer}
+.pb-add{display:inline-flex;align-items:center;gap:8px;border:1.5px dashed var(--groen-licht);background:var(--groen-zacht);color:var(--groen-dark);border-radius:10px;padding:9px 14px;font-family:inherit;font-size:13px;font-weight:700;margin-top:3px;cursor:pointer}
+.pb-total{margin-top:14px;display:flex;justify-content:space-between;align-items:center;background:#F4F8F2;border-radius:10px;padding:10px 14px;font-size:12.5px;color:var(--muted)}
+.pb-total b{font-family:'Manrope',sans-serif;color:var(--groen-dark)}
+.pn-loglbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:14px 0 8px}
+.pn-log{max-height:140px;overflow-y:auto;font-size:11.5px;color:var(--muted);line-height:1.7}
+.pn-log .leeg{opacity:.5}
 </style>
 </head>
 <body>
@@ -988,6 +1091,8 @@ body {
     <!-- Laadstatus -->
     <div id="welkomStatus" style="margin-top:16px;font-size:12px;color:#888;min-height:18px"></div>
 
+    <button onclick="verbergWelkomScherm(); if(typeof teken==='function') teken();" style="margin-top:14px;background:none;border:none;color:#2D6A4F;font-size:12.5px;font-weight:600;text-decoration:underline;cursor:pointer">Bekijk demo zonder inloggen</button>
+
     <div style="margin-top:28px;font-size:11px;color:#aaa">
       v<span id="welkomVersie"></span> · Mivena Fabriek Maastricht
     </div>
@@ -1026,6 +1131,14 @@ body {
     </button>
   </div>
 </div>
+
+<!-- TAB-BALK -->
+<div class="tab-balk">
+  <button class="tab-knop actief" id="tabPlanbord" onclick="switchView('planbord')"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M9 20V9" stroke="currentColor" stroke-width="2"/></svg> Planbord</button>
+  <button class="tab-knop" id="tabProductie" onclick="switchView('productie')"><svg viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Productie</button>
+</div>
+
+<div id="viewPlanbord" style="display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden">
 
 <!-- WEEK NAVIGATIE -->
 <div class="week-balk">
@@ -1068,6 +1181,51 @@ body {
 <div class="tl-scroll">
   <div class="tijdlijn" id="tijdlijn"></div>
 </div>
+</div><!-- /viewPlanbord -->
+
+<!-- PRODUCTIE -->
+<div id="viewProductie" style="display:none;flex-direction:column;flex:1;min-height:0;overflow:hidden">
+  <div class="prod-top">
+    <div class="prod-init"><label>Initialen</label><input id="prodInit" maxlength="4" placeholder="FH"></div>
+    <div class="prod-filtergroep"><span class="prod-flbl">Periode</span><div class="prod-periode" id="prodPeriode"></div></div>
+    <div class="prod-filtergroep"><span class="prod-flbl">Werk</span><div class="prod-periode" id="prodWerk"></div></div>
+    <label class="prod-toggle"><input type="checkbox" id="prodToonGereed" onchange="tekenProd()"> Toon afgeronde regels</label>
+    <div class="prod-telling" id="prodTelling"></div>
+  </div>
+  <div class="prod-wrap"><div id="prodLijst"></div></div>
+</div>
+
+<!-- MODAAL: bevestigen -->
+<div class="pm-bg" id="pmcBg"><div class="pm"><div class="pm-h"><h4 id="pmcTitel"></h4><p id="pmcTekst"></p></div>
+  <div class="pm-foot"><span style="flex:1"></span><button class="pm-b pm-annuleer" onclick="pmcSluit()">Annuleren</button><button class="pm-b pm-ok" id="pmcOk" onclick="pmcBevestig()">Bevestigen</button></div></div></div>
+
+<!-- MODAAL: batches -->
+<div class="pm-bg" id="pbBg"><div class="pm wide"><div class="pm-h"><h4 id="pbTitel"></h4><p id="pbSub"></p></div>
+  <div class="pm-body">
+    <div id="pbDrukKeuze" style="display:none">
+      <button class="pb-bigbtn" onclick="pbDrukVolledig()"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Volledig afgerond</button>
+      <div class="pb-of">of geef aan hoeveel al gedrukt is</div>
+      <div class="pb-deelslbl"><span class="pb-dot"></span> Gedeeltelijk gedrukt</div>
+      <div class="pb-deelsrij"><input id="pbDrukAantal" class="pb-numin" placeholder="0"><span class="pb-vantxt" id="pbDrukVan"></span><button class="pb-deelsbtn" onclick="pbDrukDeels()">Vastleggen</button></div>
+      <div class="pb-batchlbl">Batchnummer(s) — optioneel</div>
+    </div>
+    <div class="pb-collbl" id="pbCollbl"><span class="c1">Batchnummer</span><span class="c2" id="pbAantalLbl">Aantal (optioneel)</span><span class="c3"></span></div>
+    <div id="pbRows"></div>
+    <button class="pb-add" onclick="pbAddRow('','')"><span style="font-size:16px">&#65291;</span> Batchnummer toevoegen</button>
+    <div class="pb-total" id="pbTotal"></div>
+    <a id="pbReset" class="pb-reset" style="display:none" onclick="pbDrukReset()">Drukwerk terugzetten naar niet gedrukt</a>
+  </div>
+  <div class="pm-foot"><span style="flex:1"></span><button class="pm-b pm-annuleer" onclick="pbSluit()">Annuleren</button><button class="pm-b pm-ok" id="pbOk" onclick="pbBevestig()">Bevestigen</button></div></div></div>
+
+<!-- MODAAL: opmerking + logboek -->
+<div class="pm-bg" id="pnBg"><div class="pm"><div class="pm-h"><h4 id="pnTitel">Opmerkingen</h4><p id="pnSub"></p></div>
+  <div class="pm-body">
+    <div id="pnLijst" class="pn-lijst"></div>
+    <label style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em">Nieuwe opmerking</label>
+    <textarea id="pnArea" class="pm-area" rows="3" placeholder="Typ hier een opmerking..." style="margin-top:8px"></textarea>
+    <div class="pn-loglbl">Logboek van deze regel</div><div id="pnLog" class="pn-log"></div>
+  </div>
+  <div class="pm-foot"><span style="flex:1"></span><button class="pm-b pm-annuleer" onclick="pnSluit()">Sluiten</button><button class="pm-b pm-ok" onclick="pnToevoegen()">Opmerking toevoegen</button></div></div></div>
 
 <!-- MODAL -->
 <div class="modal-achtergrond" id="modal">
@@ -1235,12 +1393,13 @@ const VERSIE     = '2.1';
 const BC_TENANT  = 'ff954f83-094a-461a-95f0-cb27bddcd2fc';
 const BC_CLIENT  = 'a9cf76ae-6515-4930-98cc-b0aaecc7c7a9';
 const BC_REDIR   = window.location.href.split('?')[0].split('#')[0];
-const BC_ENV     = 'MivenaBV';
-const BC_CO_NAAM = 'WK46 Test';
+const BC_ENV     = 'MivenaSandbox01';
+const BC_CO_NAAM = 'Mivena Test SB 01';
 const BC_SCOPE   = 'https://api.businesscentral.dynamics.com/user_impersonation';
 const BC_API     = `https://api.businesscentral.dynamics.com/v2.0/${BC_TENANT}/${BC_ENV}/api/v2.0`;
 const BC_ODATA   = `https://api.businesscentral.dynamics.com/v2.0/${BC_TENANT}/${BC_ENV}/ODataV4`;
 const BC_SO_ODATA = `${BC_ODATA}/Company('${encodeURIComponent(BC_CO_NAAM)}')/SalesOrder`;
+const BC_PROD_API = `https://api.businesscentral.dynamics.com/v2.0/${BC_TENANT}/${BC_ENV}/api/mivena/prod/v1.0`;
 
 /* ── SharePoint / Graph ── */
 const GRAPH_API    = 'https://graph.microsoft.com/v1.0';
@@ -2059,6 +2218,290 @@ const testTransport = [
   { datum: dagOffset(1), ref:'VO-101', klant:'Boerderij Jansen', artikel:'Legmeel fijn',    hoeveelheid:1500, vervaldatum: dagOffset(0) },
   { datum: dagOffset(4), ref:'VO-102', klant:'Veehouderij Piet', artikel:'Vleeskuikenmix',  hoeveelheid:1200, vervaldatum: dagOffset(2) },
 ];
+/* ══════════════════════════════════════
+   PRODUCTIE-TAB (werkend, demo)
+   - per order ingepland op productiedatum (live: BC Due_Date)
+   - alleen OPEN regels; gereed verdwijnt (schakelaar toont ze)
+   - afvinken Druk/Prod/Vrd met initialen; meerdere batches mogelijk
+   - On hold komt uit BC (alleen-lezen): blokkeert productie & voorraad
+══════════════════════════════════════ */
+const PLBL={druk:'Drukwerk',productie:'Productie',voorraad:'Uit voorraad'};
+const PPERIODES=[['vandaag','Vandaag'],['week','Deze week'],['alles','Alles']];
+let pPeriode='vandaag';
+const PWERK=[['alles','Alles'],['drukken','Te drukken'],['produceren','Te produceren']];
+let pWerk='alles';
+const OPM_SVG='<svg viewBox="0 0 24 24" fill="none"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.3A8 8 0 1121 12z" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>';
+
+function pISO(d){const x=new Date(d);x.setMinutes(x.getMinutes()-x.getTimezoneOffset());return x.toISOString().slice(0,10);}
+const P_VANDAAG=pISO(new Date());
+function pDag(n){const d=new Date(P_VANDAAG+'T00:00:00');d.setDate(d.getDate()+n);return pISO(d);}
+function pWeek(){const d=new Date(P_VANDAAG+'T00:00:00');const dow=(d.getDay()+6)%7;const ma=new Date(d);ma.setDate(d.getDate()-dow);const zo=new Date(ma);zo.setDate(ma.getDate()+6);return[pISO(ma),pISO(zo)];}
+function pDatKop(iso){const d=new Date(iso+'T00:00:00');const s=d.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});return s.charAt(0).toUpperCase()+s.slice(1);}
+function pTag(iso){if(iso===P_VANDAAG)return'Productie vandaag';const d=new Date(iso+'T00:00:00');return'Productie '+d.toLocaleDateString('nl-NL',{weekday:'short',day:'numeric',month:'short'});}
+function pNu(){return new Date().toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'});}
+function pWie(){const el=document.getElementById('prodInit');const v=el&&el.value?el.value.trim().toUpperCase():'';if(v)return v;return(typeof gebruikerInit!=='undefined'&&gebruikerInit)?gebruikerInit:'??';}
+
+function pStap(){return{done:false,wie:null,tijd:null,batches:[]};}
+function pRegel(nr,art,oms,aantal,eenheid,gpe,pallets){return{nr:nr,art:art,oms:oms,aantal:aantal,eenheid:eenheid,gpe:gpe,pallets:pallets,druk:{status:'open',done:false,aantalGedrukt:null,wie:null,tijd:null,batches:[]},productie:pStap(),voorraad:pStap(),onhold:{on:false,reason:null},opmerkingen:[],log:[]};}
+function pDemo(){
+  const o1=[pRegel(10000,'LEG-025','Legmeel fijn',60,'Zakgoed 25 KG',25,6),pRegel(20000,'VKM-700','Vleeskuikenmix korrel',48,'Zakgoed 25 KG',25,8),pRegel(30000,'BIG-050','Biggenkorrel premium',40,'Zakgoed 25 KG',25,3),pRegel(40000,'KAL-010','Kalkkorrel fijn',2,'Bigbag 500 KG',500,2)];
+  o1[0].druk={status:'volledig',aantalGedrukt:null,done:true,wie:'FH',tijd:'08:15',batches:[{nr:'BATCH-2451-A',aantal:''}]};o1[0].log.push('Drukwerk gereed · BATCH-2451-A · 08:15 · FH');o1[0].opmerkingen=[{text:'Zakken controleren op juiste batch.',wie:'FH',tijd:'08:16'},{text:'Pallet apart zetten voor kwaliteitscheck.',wie:'RP',tijd:'09:02'}];
+  o1[1].druk={status:'deels',aantalGedrukt:30,done:false,wie:'FH',tijd:'15:40',batches:[{nr:'BATCH-2461-D',aantal:'30'}]};o1[1].log.push('Deels gedrukt · 30 zakken · BATCH-2461-D · 15:40 · FH');
+  o1[2].druk={status:'volledig',aantalGedrukt:null,done:true,wie:'FH',tijd:'08:20',batches:[{nr:'BATCH-2460-X',aantal:''}]};o1[2].onhold={on:true,reason:'Wacht op grondstof'};o1[2].log.push('Drukwerk gereed · 08:20 · FH');o1[2].log.push('On hold gezet in BC · reden: wacht op grondstof');
+  o1[3].productie={done:true,wie:'RP',tijd:'07:50',batches:[]};o1[3].druk={status:'volledig',aantalGedrukt:null,done:true,wie:'RP',tijd:'07:30',batches:[{nr:'BATCH-2450-K',aantal:''}]};o1[3].log.push('Drukwerk gereed · 07:30 · RP');o1[3].log.push('Productie gereed · 07:50 · RP');
+  const o2=[pRegel(10000,'SUB-100','Substraat basismix',1,'Bigbag 550 KG',550,2)];
+  o2[0].druk={status:'volledig',aantalGedrukt:null,done:true,wie:'FH',tijd:'08:40',batches:[{nr:'BATCH-2455-S',aantal:''}]};o2[0].log.push('Drukwerk gereed · 08:40 · FH');
+  const o3=[pRegel(10000,'FG-020','Fieldgrown 20-5-10',60,'Zakgoed 20 KG',20,4)];
+  return[
+    {no:'BD00004',klant:'Boerderij Jansen',productiedatum:pDag(0),regels:o1},
+    {no:'BD00007',klant:'Compo Expert',productiedatum:pDag(0),regels:o2},
+    {no:'BD00009',klant:'Plantpol',productiedatum:pDag(1),regels:o3},
+    {no:'BD00014',klant:'De Groene Weide',productiedatum:pDag(4),regels:[pRegel(10000,'LEG-025','Legmeel fijn',27,'Zakgoed 25 KG',25,7)]}
+  ];
+}
+let pData=pDemo();
+let prodLive=false;
+async function prodPatchBC(r, body){
+  if(!prodLive || !r || !r._systemId) return true;
+  try{
+    await bcPatch(`${BC_PROD_API}/companies(${bcBedrijfId})/productionLines(${r._systemId})`, body);
+    return true;
+  }catch(e){ if(typeof toon==='function') toon('BC: '+(e.message||e)); return false; }
+}
+async function prodLaadBC(){
+  var lijst=document.getElementById('prodLijst');
+  lijst.innerHTML='<div class="prod-leeg">Laden uit Business Central…</div>';
+  try{
+    var res=await bcGet(`${BC_PROD_API}/companies(${bcBedrijfId})/productionLines`);
+    var rows=(res&&res.value)||[];
+    var map={};
+    rows.forEach(function(x){
+      var key=x.orderNo;
+      if(!map[key]) map[key]={no:x.orderNo,klant:x.customerName||'',productiedatum:(x.productionDate||'').substring(0,10),regels:[]};
+      var st=x.printDone?'volledig':((x.printQtyPrinted>0)?'deels':'open');
+      map[key].regels.push({
+        nr:x.lineNo, art:x.itemNo, oms:x.description, aantal:x.quantity, eenheid:x.unitOfMeasureCode||'',
+        gpe:(x.quantity? (x.weight/x.quantity):0), pallets:x.pallets||0,
+        druk:{status:st,done:!!x.printDone,aantalGedrukt:x.printQtyPrinted||0,wie:null,tijd:null,batches:[]},
+        productie:{done:!!x.productionDone,wie:null,tijd:null,batches:[]},
+        voorraad:{done:!!x.fromStock,wie:null,tijd:null,batches:[]},
+        onhold:{on:!!x.onHold,reason:x.onHoldReason||null},
+        opmerkingen:[], _commentCount:x.commentCount||0, _systemId:x.systemId, _weight:(x.weight!=null?Math.round(x.weight):0), log:[]
+      });
+    });
+    pData=Object.keys(map).map(function(k){return map[k];});
+    prodLive=true;
+  }catch(e){
+    prodLive=false;
+    lijst.innerHTML='<div class="prod-leeg">Kon productie niet laden uit BC: '+(e.message||e)+'</div>';
+    tekenPeriode(); tekenWerk(); return;
+  }
+  tekenPeriode(); tekenWerk(); tekenProd();
+}
+
+function pCompleet(r){return r.productie.done||r.voorraad.done;}
+function pZichtbaar(){
+  const wr=pWeek();
+  return pData.filter(function(o){
+    if(pPeriode==='vandaag')return o.productiedatum===P_VANDAAG;
+    if(pPeriode==='week')return o.productiedatum>=wr[0]&&o.productiedatum<=wr[1];
+    return true;
+  }).sort(function(a,b){return a.productiedatum<b.productiedatum?-1:1;});
+}
+function tekenPeriode(){document.getElementById('prodPeriode').innerHTML=PPERIODES.map(function(p){return'<button class="prod-pchip'+(p[0]===pPeriode?' actief':'')+'" onclick="zetPeriode(\''+p[0]+'\')">'+p[1]+'</button>';}).join('');}
+function zetPeriode(k){pPeriode=k;tekenPeriode();tekenWerk();tekenProd();}
+function tekenWerk(){document.getElementById('prodWerk').innerHTML=PWERK.map(function(p){return'<button class="prod-pchip'+(p[0]===pWerk?' actief':'')+'" onclick="zetWerk(\''+p[0]+'\')">'+p[1]+'</button>';}).join('');}
+function zetWerk(k){pWerk=k;tekenWerk();tekenProd();}
+function pRegelZichtbaar(r){
+  if(pWerk==='drukken')return !pCompleet(r)&&r.druk.status!=='volledig';
+  if(pWerk==='produceren')return !pCompleet(r)&&r.druk.status!=='open'&&!r.onhold.on;
+  return document.getElementById('prodToonGereed').checked?true:!pCompleet(r);
+}
+function tekenTelling(){var z=pZichtbaar();var orders=0,regels=0;z.forEach(function(o){var n=o.regels.filter(pRegelZichtbaar).length;if(n){orders++;regels+=n;}});document.getElementById('prodTelling').textContent=orders+' orders · '+regels+' regels';}
+
+function pSq(o,r,stap){
+  var st=r[stap];
+  if(stap==='druk'){
+    var s=st.status||'open';
+    var dcls='psc'+(s==='volledig'?' on':(s==='deels'?' deels':''));
+    var sym=s==='volledig'?'✔':(s==='deels'?'◐':'○');
+    var dtip=s==='deels'?('Deels gedrukt: '+(st.aantalGedrukt||'?')+' zakken'):(s==='volledig'?'Volledig gedrukt':'Nog niet gedrukt');
+    return'<td class="scol"><span class="'+dcls+'" title="'+dtip+'" onclick="prodStap(\''+o.no+'\','+r.nr+',\'druk\')">'+sym+'</span></td>';
+  }
+  var aan=st.done;
+  var blok=false,tip='';
+  if(!aan){
+    if(stap==='productie'){ if(r.onhold.on){blok=true;tip='On hold (in BC)';} else if(r.druk.status==='open'){blok=true;tip='Eerst (deels) drukken';} }
+    if(stap==='voorraad'){ if(r.onhold.on){blok=true;tip='On hold (in BC)';} }
+  }
+  if(blok)return'<td class="scol"><span class="psc lock" title="'+tip+'">&ndash;</span></td>';
+  var cls='psc'+(aan?(stap==='voorraad'?' von':' on'):'');
+  var tt=(aan&&st.batches&&st.batches.length)?('batch: '+st.batches.map(function(b){return b.nr;}).join(', ')):'';
+  return'<td class="scol"><span class="'+cls+'" title="'+tt+'" onclick="prodStap(\''+o.no+'\','+r.nr+',\''+stap+'\')">'+(aan?'✔':'○')+'</span></td>';
+}
+function pRstat(r){
+  if(r.onhold.on)return'<span class="prod-rstat hold">🔒 '+(r.onhold.reason||'On hold')+'</span>';
+  if(r.productie.done)return'<span class="prod-rstat ger">✓ Geproduceerd</span>';
+  if(r.voorraad.done)return'<span class="prod-rstat ger">✓ Uit voorraad</span>';
+  if(r.druk.status==='volledig')return'<span class="prod-rstat bezig">Te produceren</span>';
+  if(r.druk.status==='deels')return'<span class="prod-rstat bezig">Deels gedrukt'+(r.druk.aantalGedrukt?' ('+r.druk.aantalGedrukt+' zk)':'')+' · kan produceren</span>';
+  return'<span class="prod-rstat todo">Nog te doen</span>';
+}
+function pRij(o,r){
+  var onholdCel=r.onhold.on?'<span class="prod-lock">🔒 On hold</span>':'<span class="prod-dash">–</span>';
+  var klasse='prow'+(r.onhold.on?' hold':'')+(pCompleet(r)?' ger':'');
+  var aant=(r._commentCount!=null?r._commentCount:r.opmerkingen.length);var opmCel=aant?'<span class="prod-opmbadge" title="'+aant+' opmerking(en)" onclick="pnOpen(\''+o.no+'\','+r.nr+')">'+OPM_SVG+aant+'</span>':'<span class="prod-dash">–</span>';
+  return'<tr class="'+klasse+'">'+
+    '<td class="p-art"><b>'+r.oms+'</b> <span>'+r.art+'</span></td>'+
+    '<td>'+r.aantal+' st</td>'+
+    '<td>'+r.eenheid+'</td>'+
+    '<td>'+r.pallets+'</td>'+
+    '<td><b>'+((r._weight!=null?r._weight:(r.aantal*r.gpe)))+' KG</b></td>'+
+    pSq(o,r,'druk')+pSq(o,r,'productie')+pSq(o,r,'voorraad')+
+    '<td class="scol" style="width:80px">'+onholdCel+'</td>'+
+    '<td style="width:140px">'+pRstat(r)+'</td>'+
+    '<td style="width:170px" class="opmcel">'+opmCel+'</td>'+
+    '<td class="scol" style="width:46px"><button class="prod-menu" title="Opmerking toevoegen" onclick="pnOpen(\''+o.no+'\','+r.nr+')">&#65291;</button></td></tr>';
+}
+function pKaart(o){
+  var regels=o.regels.filter(pRegelZichtbaar);
+  if(!regels.length)return'';
+  var ger=o.regels.filter(pCompleet).length;
+  var hold=o.regels.filter(function(r){return r.onhold.on&&!pCompleet(r);}).length;
+  var open=o.regels.filter(function(r){return!pCompleet(r)&&!r.onhold.on;}).length;
+  var badges='';
+  if(open)badges+='<span class="prod-badge">'+open+' open</span>';
+  if(ger)badges+='<span class="prod-badge">✓ '+ger+' gereed</span>';
+  if(hold)badges+='<span class="prod-badge">🔒 '+hold+' on hold</span>';
+  var h='<div class="prod-card"><div class="prod-tile"><div class="prod-titel"><span class="prod-tnr">'+o.no+'</span><span class="prod-tkl">'+o.klant+'</span></div><span class="prod-ttag">'+pTag(o.productiedatum)+'</span><div class="prod-tsum">'+badges+'</div></div>';
+  h+='<table class="ptable"><thead><tr><th style="width:19%">Artikel</th><th>Aantal</th><th>Eenheid</th><th>Pal</th><th>Gewicht</th><th class="scol">Druk</th><th class="scol">Prod</th><th class="scol">Vrd</th><th class="scol" style="width:80px">On hold</th><th style="width:140px">Regelstatus</th><th style="width:170px">Opmerkingen</th><th style="width:46px"></th></tr></thead><tbody>';
+  regels.forEach(function(r){h+=pRij(o,r);});
+  return h+'</tbody></table></div>';
+}
+function tekenProd(){
+  var lijst=document.getElementById('prodLijst');
+  var z=pZichtbaar();
+  var html='',huidig=null,iets=false;
+  z.forEach(function(o){
+    var kaart=pKaart(o);
+    if(!kaart)return;
+    if(o.productiedatum!==huidig){huidig=o.productiedatum;html+='<div class="prod-datelabel">'+(huidig===P_VANDAAG?'Vandaag · ':'')+pDatKop(huidig)+'</div>';}
+    html+=kaart;iets=true;
+  });
+  lijst.innerHTML=iets?html:'<div class="prod-leeg">Geen ingeplande orders in deze periode.</div>';
+  tekenTelling();
+}
+function pVind(no,nr){var o=pData.find(function(x){return x.no===no;});if(!o)return[null,null];return[o,o.regels.find(function(x){return x.nr===nr;})];}
+function pLog(r,txt){r.log.push(txt+' · '+pNu()+' · '+pWie());}
+
+/* ── afvinken ── */
+function prodStap(no,nr,stap){
+  var v=pVind(no,nr),o=v[0],r=v[1];if(!r)return;
+  if(r.onhold.on&&(stap==='productie'||stap==='voorraad'))return; // geblokkeerd
+  if(stap==='productie'&&r.druk.status==='open')return; // eerst (deels) drukken
+  if(stap==='druk'){ pbOpen(no,nr,'druk'); return; }
+  var st=r[stap],label=PLBL[stap];
+  if(st.done){
+    pmcOpen(label+' terugdraaien?','Je draait "'+label+'" terug voor '+r.art+' ('+o.no+'). Wordt vastgelegd in het logboek met jouw initialen ('+pWie()+').','Ja, terugdraaien','var(--amber)',function(){var body=(stap==='productie'?{productionDone:false}:{fromStock:false});prodPatchBC(r,body).then(function(ok){if(!ok)return;st.done=false;st.wie=null;st.tijd=null;st.batches=[];pLog(r,label+' ongedaan gemaakt');tekenProd();});});
+    return;
+  }
+  if(stap==='voorraad'){ pbOpen(no,nr,stap); return; }
+  // productie: bevestigen
+  pmcOpen(label+' bevestigen','Bevestig "'+label+'" voor '+r.art+' ('+o.no+').','Bevestigen','var(--groen-mid)',function(){prodPatchBC(r,{productionDone:true}).then(function(ok){if(!ok)return;st.done=true;st.wie=pWie();st.tijd=pNu();pLog(r,label+' gereed');tekenProd();});});
+}
+
+/* ── bevestig-modaal ── */
+var _pmcCb=null;
+function pmcOpen(titel,tekst,okLabel,okKleur,cb){document.getElementById('pmcTitel').textContent=titel;document.getElementById('pmcTekst').textContent=tekst;var ok=document.getElementById('pmcOk');ok.textContent=okLabel||'Bevestigen';ok.style.background=okKleur||'var(--groen-mid)';_pmcCb=cb;document.getElementById('pmcBg').classList.add('open');}
+function pmcSluit(){document.getElementById('pmcBg').classList.remove('open');_pmcCb=null;}
+function pmcBevestig(){var cb=_pmcCb;pmcSluit();if(cb)cb();}
+
+/* ── batch-modaal ── */
+var _pbCtx=null;
+function pbVerzamelBatches(){var b=[];document.querySelectorAll('#pbRows .pb-row').forEach(function(row){var nr=row.querySelector('.pb-binput').value.trim();var q=row.querySelector('.pb-qinput');var aantal=q?q.value.trim():'';if(nr)b.push({nr:nr,aantal:aantal});});return b;}
+function pbDrukVolledig(){if(!_pbCtx)return;var v=pVind(_pbCtx.no,_pbCtx.nr),r=v[1];var batches=pbVerzamelBatches();var oms=batches.length?(batches.length>1?(batches.length+' batches'):batches[0].nr):'geen batch';prodPatchBC(r,{printDone:true}).then(function(ok){if(!ok)return;r.druk={status:'volledig',done:true,aantalGedrukt:null,wie:pWie(),tijd:pNu(),batches:batches};pLog(r,'Drukwerk volledig gereed · '+oms);pbSluit();tekenProd();});}
+function pbDrukDeels(){if(!_pbCtx)return;var v=pVind(_pbCtx.no,_pbCtx.nr),r=v[1];var a=parseInt((document.getElementById('pbDrukAantal').value||'').replace(/[^0-9]/g,''))||null;if(!a){return;}var batches=pbVerzamelBatches();var oms=batches.length?(batches.length>1?(batches.length+' batches'):batches[0].nr):'geen batch';prodPatchBC(r,{printQtyPrinted:a,printDone:false}).then(function(ok){if(!ok)return;r.druk={status:'deels',done:false,aantalGedrukt:a,wie:pWie(),tijd:pNu(),batches:batches};pLog(r,'Deels gedrukt · '+a+' zakken · '+oms);pbSluit();tekenProd();});}
+function pbDrukReset(){if(!_pbCtx)return;var v=pVind(_pbCtx.no,_pbCtx.nr),r=v[1];prodPatchBC(r,{printDone:false,printQtyPrinted:0}).then(function(ok){if(!ok)return;r.druk={status:'open',done:false,aantalGedrukt:null,wie:null,tijd:null,batches:[]};pLog(r,'Drukwerk teruggezet naar: nog niet gedrukt');pbSluit();tekenProd();});}
+function pbAddRow(batch,aantal){var ph=(_pbCtx&&_pbCtx.ph)?_pbCtx.ph:'aantal';var isDruk=(_pbCtx&&_pbCtx.stap==='druk');var d=document.createElement('div');d.className='pb-row';d.innerHTML='<input class="pb-binput" value="'+(batch||'').replace(/"/g,'&quot;')+'" placeholder="bijv. BATCH-2451-A">'+(isDruk?'':'<input class="pb-qinput" value="'+(aantal||'')+'" placeholder="'+ph+'" oninput="pbTotaal()">')+'<button class="pb-rm" onclick="this.parentNode.remove();pbTotaal()">×</button>';document.getElementById('pbRows').appendChild(d);}
+function pbOpen(no,nr,stap){
+  var v=pVind(no,nr),o=v[0],r=v[1];
+  var tot=r.aantal*r.gpe;
+  var cfg=(stap==='druk')?{unit:'zakken',lbl:'Aantal zakken (optioneel)',ph:'aantal',cmp:false,doel:0}:{unit:'KG',lbl:'Aantal (optioneel)',ph:'kg',cmp:true,doel:tot};
+  _pbCtx={no:no,nr:nr,stap:stap,unit:cfg.unit,ph:cfg.ph,cmp:cfg.cmp,doel:cfg.doel};
+  document.getElementById('pbAantalLbl').textContent=cfg.lbl;
+  document.getElementById('pbTitel').textContent=PLBL[stap]+' — batchnummers';
+  document.getElementById('pbSub').textContent=r.oms+' ('+r.art+') · '+o.no+' · '+r.aantal+' × '+r.eenheid+' · '+(r.aantal*r.gpe)+' KG';
+  document.getElementById('pbOk').textContent='Bevestigen · '+PLBL[stap];
+  if(stap==='druk'){
+    document.getElementById('pbTitel').textContent='Drukwerk';
+    document.getElementById('pbDrukKeuze').style.display='';
+    document.getElementById('pbCollbl').style.display='none';
+    document.getElementById('pbTotal').style.display='none';
+    document.getElementById('pbOk').style.display='none';
+    document.getElementById('pbDrukVan').textContent='van '+r.aantal+' zakken gedrukt';
+    document.getElementById('pbDrukAantal').value=r.druk.aantalGedrukt||'';
+    document.getElementById('pbReset').style.display=(r.druk.status&&r.druk.status!=='open')?'':'none';
+  }else{
+    document.getElementById('pbDrukKeuze').style.display='none';
+    document.getElementById('pbCollbl').style.display='';
+    document.getElementById('pbTotal').style.display='';
+    document.getElementById('pbOk').style.display='';
+    document.getElementById('pbReset').style.display='none';
+  }
+  var rows=document.getElementById('pbRows');rows.innerHTML='';
+  var best=r[stap].batches;
+  if(best&&best.length){best.forEach(function(b){pbAddRow(b.nr,b.aantal);});}else{pbAddRow('','');}
+  pbTotaal();document.getElementById('pbBg').classList.add('open');
+}
+function pbSluit(){document.getElementById('pbBg').classList.remove('open');_pbCtx=null;}
+function pbTotaal(){
+  if(!_pbCtx){return;}
+  var v=pVind(_pbCtx.no,_pbCtx.nr),r=v[1];
+  var qs=document.querySelectorAll('#pbRows .pb-qinput');var som=0,heeft=false;
+  qs.forEach(function(q){var n=parseFloat((q.value||'').replace(/[^0-9.,]/g,'').replace(',','.'));if(!isNaN(n)){som+=n;heeft=true;}});
+  var el=document.getElementById('pbTotal');
+  var unit=(_pbCtx&&_pbCtx.unit)?_pbCtx.unit:'kg';
+  if(!heeft){el.innerHTML='<span>Aantal per batch is optioneel.</span>';return;}
+  if(_pbCtx&&_pbCtx.cmp){
+    var doel=(_pbCtx&&_pbCtx.doel)?_pbCtx.doel:0;
+    var compleet=Math.round(som)===doel;
+    el.innerHTML='<span>Totaal ingevoerd: <b>'+(Math.round(som))+' '+unit+'</b> van '+doel+' '+unit+'</span>'+(compleet?'<span style="color:var(--groen-mid);font-weight:700;font-size:12px">✓ compleet</span>':'');
+  } else {
+    el.innerHTML='<span>Totaal ingevoerd: <b>'+(Math.round(som))+' '+unit+'</b></span>';
+  }
+}
+function pbBevestig(){
+  if(!_pbCtx)return;var ctx=_pbCtx;var v=pVind(ctx.no,ctx.nr),r=v[1];
+  var batches=pbVerzamelBatches();
+  var oms=batches.length?(batches.length>1?(batches.length+' batches'):batches[0].nr):'geen batch';
+  var st=r[ctx.stap];
+  prodPatchBC(r,{fromStock:true}).then(function(ok){if(!ok)return;st.done=true;st.wie=pWie();st.tijd=pNu();st.batches=batches;pLog(r,PLBL[ctx.stap]+' gereed · '+oms);pbSluit();tekenProd();});
+}
+
+/* ── opmerking + logboek ── */
+var _pnCtx=null;
+function pnOpen(no,nr){var v=pVind(no,nr),o=v[0],r=v[1];_pnCtx={no:no,nr:nr};
+  document.getElementById('pnSub').textContent=r.art+' · '+o.no;
+  var lijst=document.getElementById('pnLijst');
+  lijst.innerHTML=r.opmerkingen.length?r.opmerkingen.map(function(op){return'<div class="pn-opm">'+op.text+'<span class="meta">— '+op.wie+' · '+op.tijd+'</span></div>';}).join(''):'<div class="leeg">Nog geen opmerkingen.</div>';
+  document.getElementById('pnArea').value='';
+  var log=document.getElementById('pnLog');
+  log.innerHTML=r.log.length?r.log.map(function(l){return'• '+l;}).join('<br>'):'<span class="leeg">Nog geen acties.</span>';
+  document.getElementById('pnBg').classList.add('open');
+}
+function pnSluit(){document.getElementById('pnBg').classList.remove('open');_pnCtx=null;}
+function pnToevoegen(){if(!_pnCtx)return;var v=pVind(_pnCtx.no,_pnCtx.nr),r=v[1];var t=document.getElementById('pnArea').value.trim();if(!t)return;r.opmerkingen.push({text:t,wie:pWie(),tijd:pNu()});pLog(r,'Opmerking toegevoegd');tekenProd();pnOpen(_pnCtx.no,_pnCtx.nr);}
+
+/* ── tab-wissel ── */
+function switchView(welke){
+  var plan=welke==='planbord';
+  document.getElementById('viewPlanbord').style.display=plan?'flex':'none';
+  document.getElementById('viewProductie').style.display=plan?'none':'flex';
+  document.getElementById('tabPlanbord').classList.toggle('actief',plan);
+  document.getElementById('tabProductie').classList.toggle('actief',!plan);
+  if(!plan){var pi=document.getElementById('prodInit');if(pi&&!pi.value&&typeof gebruikerInit!=='undefined'&&gebruikerInit)pi.value=gebruikerInit;if(typeof verbonden!=='undefined'&&verbonden){prodLaadBC();}else{prodLive=false;tekenPeriode();tekenWerk();tekenProd();}}
+}
+
 
 /* ══════════════════════════════════════
    TEKEN
