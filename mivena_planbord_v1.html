@@ -2262,11 +2262,13 @@ function pDemo(){
 let pData=pDemo();
 let prodLive=false;
 async function prodPatchBC(r, body){
-  if(!prodLive || !r || !r._systemId) return true;
+  if(!prodLive) return true;                       // demo-modus: alleen lokaal bijwerken
+  if(!r || !r._systemId){ if(typeof toon==='function') toon('⚠ Geen systemId — niet opgeslagen in BC'); return false; }
   try{
     await bcPatch(`${BC_PROD_API}/companies(${bcBedrijfId})/productionLines(${r._systemId})`, body);
+    if(typeof toon==='function') toon('✓ Opgeslagen in BC');
     return true;
-  }catch(e){ if(typeof toon==='function') toon('BC: '+(e.message||e)); return false; }
+  }catch(e){ if(typeof toon==='function') toon('⚠ BC-fout: '+(e.message||e)); return false; }
 }
 async function prodLaadBC(){
   var lijst=document.getElementById('prodLijst');
